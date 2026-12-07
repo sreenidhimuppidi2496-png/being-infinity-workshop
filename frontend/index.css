@@ -24,3 +24,23 @@
     cursor: pointer;
 
 }
+.nav {
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 15px;
+    background-color: lightgray;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.nav a {
+    padding: 15px;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    cursor: pointer;
+    background-color: orange;
+}
