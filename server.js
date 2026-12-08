@@ -103,6 +103,3 @@ app.delete("/api/users/:id", function(req, res) {
     })
 })
 
-app.listen(port, function() {
-    console.log("Server is running on : http://localhost:" + port);
-})
